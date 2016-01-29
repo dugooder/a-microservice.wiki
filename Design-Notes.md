@@ -1,8 +1,7 @@
 ##Design
 In progress
 
-##Components
-
+###Components
 * [.NET 4.5.2](https://www.microsoft.com/net) - the frameworks used.
 * [Visual Studio 2015 Community Edition](https://www.visualstudio.com) - a integrated development enviroment.
 * [Visual Studio Code](https://code.visualstudio.com/) - a programmer's editor. 
@@ -15,15 +14,9 @@ In progress
 * [Topshelf](http://topshelf-project.com/) - a library to faciliate the implementation of a windows service.
 * [Fluent Validation](https://github.com/JeremySkinner/FluentValidation) - A small validation library.
 
-##Solution
-
-###Projects
+####Solution's Projects
 * `service` - is a windows service and command line application.  
-
 * `common` - common classes 
-
 * `common.tests` -  unit tests for the common project
-
 * `service.health` - a 'heart beat' service
-
 * `service.health.tests` - a 'heart beat' service
