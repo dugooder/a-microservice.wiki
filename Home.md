@@ -1,3 +1,5 @@
+[![Build status](https://ci.appveyor.com/api/projects/status/guwi68ypx6i2bue8?svg=true)](https://ci.appveyor.com/project/dugooder/a-microservice)
+
 ###What is this?
 [Microservices](http://martinfowler.com/articles/microservices.html#CharacteristicsOfAMicroserviceArchitecture), a focused service, is a popular design approach. I have created one microservice for my employer and using what I learned I making this template.  I believe this design pattern will be dominate for the foreseeable future for many use cases.
 
